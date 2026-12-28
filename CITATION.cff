@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite this release when using the manuscript or the verification data."
+title: "Explicit bounds for minimal log discrepancies: Ramified regular surfaces in mixed characteristic, Newton-nondegenerate rings and effective termination"
+version: "1.0.0"
+date-released: "2026-12-28"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: "qianpeng@student.unimelb.edu.au"
+contact:
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: "qianpeng@student.unimelb.edu.au"
+repository-code: "https://github.com/zxcipo753/shokurov-mld-acc-mixed-characteristic-and-explicit-bounds"
+abstract: >-
+  We give an explicit bound for the ambient log discrepancy of a divisor
+  computing a nonnegative minimal log discrepancy or witnessing negativity
+  on an excellent regular surface. The bound applies to arbitrary weighted
+  ideals, even in ramified mixed characteristic. In higher-dimensional complete
+  regular local rings, a simultaneous Newton nondegeneracy condition reduces
+  the closed-point infimum to that of the monomial support ideals. We give
+  an integer recursion for these rings and for tame quotient surfaces at
+  every prime. In each fixed dimension we prove termination of a search for
+  the characteristic cutoff and discrepancy bound for smooth germs and
+  their tame finite quotients, with no bound on the group order. The search
+  accepts exact rational or real algebraic coefficients. For coefficients in
+  a fixed set satisfying the descending chain condition, we obtain the ascending
+  chain condition and uniform ideal-adic constancy in each stated class.
+keywords:
+  - minimal log discrepancies
+  - mixed characteristic
+  - regular surfaces
+  - Newton nondegeneracy
+  - effective bounds
+  - tame quotients
+  - ascending chain condition
+  - ideal-adic constancy
